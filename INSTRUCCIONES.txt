@@ -1,0 +1,43 @@
+═══════════════════════════════════════════════════════
+ UAH — DIAGNÓSTICO EDUCATIVO  |  Sistema de Encuestas
+═══════════════════════════════════════════════════════
+
+ARCHIVOS EN ESTE PAQUETE:
+  index.html    ← Toda la aplicación (archivo principal)
+  manifest.json ← Configuración PWA (instalable en celular)
+  sw.js         ← Service Worker (funciona sin internet)
+  icon-192.png  ← Ícono de app
+  icon-512.png  ← Ícono de app (grande)
+  INSTRUCCIONES.txt ← Este archivo
+
+───────────────────────────────────────────────────────
+OPCIÓN 1: NETLIFY DROP (MÁS FÁCIL — GRATIS)
+───────────────────────────────────────────────────────
+1. Ve a: https://app.netlify.com/drop
+2. Arrastra TODA LA CARPETA a la página
+3. Listo — te da una URL pública en segundos
+
+───────────────────────────────────────────────────────
+OPCIÓN 2: GITHUB PAGES (GRATIS)
+───────────────────────────────────────────────────────
+1. Crea cuenta en https://github.com
+2. Nuevo repositorio → sube los archivos
+3. Settings → Pages → Branch: main → Save
+4. URL: https://tu-usuario.github.io/tu-repo
+
+───────────────────────────────────────────────────────
+OPCIÓN 3: CUALQUIER HOSTING (cPanel, GoDaddy, etc.)
+───────────────────────────────────────────────────────
+1. Conéctate por FTP o File Manager
+2. Sube TODOS los archivos a public_html/
+3. Abre tu dominio — ya funciona
+
+───────────────────────────────────────────────────────
+CONTRASEÑAS DEL SISTEMA:
+───────────────────────────────────────────────────────
+  Admin:      uah2024admin
+  Supervisor: uah2024super
+  Encuestadores: su ID como contraseña (ej: RAUL / RAUL)
+               o la contraseña genérica: 1234
+
+═══════════════════════════════════════════════════════
